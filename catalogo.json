@@ -1,0 +1,10 @@
+{
+  "formato": 1,
+  "hosts": [
+    "github.com",
+    "objects.githubusercontent.com",
+    "release-assets.githubusercontent.com",
+    "raw.githubusercontent.com"
+  ],
+  "traducoes": []
+}

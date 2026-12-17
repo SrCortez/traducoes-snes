@@ -1,0 +1,13 @@
+name: Conferir o catálogo
+on:
+  push:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  conferir:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/test_conferir.py
+      - run: python3 scripts/conferir.py
