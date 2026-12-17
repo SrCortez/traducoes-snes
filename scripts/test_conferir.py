@@ -21,6 +21,9 @@ class Testes(unittest.TestCase):
     def test_certo(self):
         self.assertEqual([], self.erros())
 
+    def test_autorizado(self):
+        self.assertEqual([], self.erros(lambda t: t.update(autorizacao="autorizado: e-mail de 20/12/2026")))
+
     def test_vazio(self):
         self.assertEqual([], c.conferir({**BOM, "traducoes": []}))
 
@@ -30,6 +33,7 @@ class Testes(unittest.TestCase):
     def test_recusados(self):
         casos = {
             "sem autorização": lambda t: t.update(autorizacao="Nenhuma"),
+            "pedido sem resposta": lambda t: t.update(autorizacao="pedido enviado em 20/12/2026"),
             "http": lambda t: t["download"].update(url="http://github.com/x"),
             "host de fora": lambda t: t["download"].update(url="https://github.com.mau.example/x"),
             "usuário no endereço": lambda t: t["download"].update(url="https://github.com@mau.example/x"),

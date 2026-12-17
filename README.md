@@ -23,7 +23,7 @@ Cada item de `traducoes` em `catalogo.json`:
 | `semCabecalho` | `true`: o CRC32 foi calculado sem o cabeçalho de copiadora |
 | `grupo`, `versao`, `progresso` | Quem traduziu, versão e porcentagem (0 a 100) |
 | `pagina` | Página do grupo, em `https` |
-| `autorizacao` | `própria`, o registro do pedido com data, ou `nenhuma` |
+| `autorizacao` | `própria`; `autorizado: ` e onde está registrado, com data (exemplo: `autorizado: e-mail de 20/12/2026`); ou `nenhuma`. Pedido ainda sem resposta é `nenhuma` |
 | `download` | Só com autorização: `url`, `bytes`, `sha256` e `tipo` (`bps`, `ips` ou `zip`) |
 
 ## Conferir

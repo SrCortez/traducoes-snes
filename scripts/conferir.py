@@ -80,7 +80,7 @@ def conferir(catalogo, baixar=baixar):
         if not str(t.get("pagina", "")).startswith("https://"):
             falhas.append("pagina precisa ser https")
         if "download" in t:
-            if str(t.get("autorizacao", "")).strip().lower() in ("", "nenhuma"):
+            if not re.match(r"(própria|autorizad[oa])($|[ :,(])", str(t.get("autorizacao", "")).strip(), re.IGNORECASE):
                 falhas.append("download sem autorização do grupo")
             else:
                 falhas += conferir_download(t["download"], baixar)
