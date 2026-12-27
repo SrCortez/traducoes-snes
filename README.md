@@ -1,7 +1,11 @@
 # Traduções de jogos de Super Nintendo
 
 Catálogo de traduções em português para jogos de Super Nintendo, feito para ser lido pelo
-[PS2 Kit](https://github.com/SrCortez/ps2-kit). **Ainda está vazio** e o programa ainda não o usa.
+[PS2 Kit](https://github.com/SrCortez/ps2-kit). O programa lê esta lista desde a versão 0.18.0.
+**Ainda está vazio:** enquanto não houver tradução cadastrada, nada muda no programa.
+
+Achou algo errado numa ficha, ou é de um grupo de tradução e quer incluir, corrigir ou tirar a sua? Abra uma
+[issue](https://github.com/SrCortez/traducoes-snes/issues).
 
 ## Regras
 
