@@ -5,7 +5,7 @@ Catálogo de traduções de SNES para o PS2 Kit. Regras e formato: `README.md`. 
 
 ## Como seguir sem o Claude (27/12/2026)
 
-- **Estado:** público desde 27/12/2026 (decisão do dono), com o catálogo ainda vazio. O PS2 Kit lê a lista desde a
+- **Estado:** privado de novo desde 27/12/2026 (aberto e fechado no mesmo dia, decisão do dono), com o catálogo vazio. Para o PS2 Kit ler a lista o repositório precisa estar público. O PS2 Kit lê a lista desde a
   0.18.0 (seção Super Nintendo da aba Apps); com ela vazia, a tela fica igual, só com a tradução por arquivo da pessoa.
   Correções e pedidos de fora chegam pelas issues.
 - **Testar:** `python scripts/conferir.py` (o catálogo) e `python scripts/test_conferir.py` (a própria conferência).
