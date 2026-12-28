@@ -10,7 +10,8 @@ from urllib.parse import urlsplit
 HOSTS = {"github.com", "objects.githubusercontent.com", "release-assets.githubusercontent.com",
          "raw.githubusercontent.com"}
 TAMANHO_MAXIMO = 16 * 1024 * 1024
-TEXTOS = ("jogo", "crcRom", "grupo", "versao", "pagina", "autorizacao")
+TEXTOS = ("jogo", "crcRom", "grupo", "pagina", "autorizacao")
+# Versão e progresso podem faltar numa ficha que só avisa (a origem nem sempre diz); com download, são obrigatórios.
 
 
 def endereco_permitido(url):
@@ -75,8 +76,13 @@ def conferir(catalogo, baixar=baixar):
             falhas.append("crcRom precisa ter 8 caracteres hexadecimais, em maiúsculas")
         if t.get("semCabecalho") is not True:
             falhas.append("semCabecalho precisa ser true")
-        if type(t.get("progresso")) is not int or not 0 <= t["progresso"] <= 100:
-            falhas.append("progresso precisa estar entre 0 e 100")
+        com_download = "download" in t
+        if "versao" in t or com_download:
+            if not isinstance(t.get("versao"), str) or not t["versao"].strip():
+                falhas.append("falta versao")
+        if "progresso" in t or com_download:
+            if type(t.get("progresso")) is not int or not 0 <= t["progresso"] <= 100:
+                falhas.append("progresso precisa estar entre 0 e 100")
         if not str(t.get("pagina", "")).startswith("https://"):
             falhas.append("pagina precisa ser https")
         if "download" in t:

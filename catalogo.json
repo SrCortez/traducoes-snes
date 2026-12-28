@@ -6,5 +6,2936 @@
     "release-assets.githubusercontent.com",
     "raw.githubusercontent.com"
   ],
-  "traducoes": []
+  "traducoes": [
+    {
+      "jogo": "3 Ninjas Kick Back",
+      "crcRom": "F2EE11F9",
+      "semCabecalho": true,
+      "grupo": "Dimble e Deda22",
+      "versao": "1.1",
+      "progresso": 100,
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/3-ninjas-kick-back-dimble-e-deda22/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "AAAHH!!! Real Monsters",
+      "crcRom": "946313FB",
+      "semCabecalho": true,
+      "grupo": "Tecno Tradu BR",
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/aaahh-real-monsters-tecno-tradu-br/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "ActRaiser 2",
+      "crcRom": "630E16A1",
+      "semCabecalho": true,
+      "grupo": "Trans-Center",
+      "versao": "1.0",
+      "progresso": 100,
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/actraiser-2-trans-center/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "ActRaiser",
+      "crcRom": "EAC3358D",
+      "semCabecalho": true,
+      "grupo": "BlackThorne",
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/actraiser-blackthorne/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Aero Fighters",
+      "crcRom": "F194D00A",
+      "semCabecalho": true,
+      "grupo": "Monkey's Traduções",
+      "versao": "Beta",
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/aero-fighters-monkeys-traducoes/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Aero Fighters",
+      "crcRom": "F194D00A",
+      "semCabecalho": true,
+      "grupo": "ripman",
+      "versao": "1.0",
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/aero-fighters-ripman/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Aladdin",
+      "crcRom": "124D8E4D",
+      "semCabecalho": true,
+      "grupo": "Doidao66",
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/aladdin-doidao66-e-nemesis/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Aladdin",
+      "crcRom": "EBFF7B66",
+      "semCabecalho": true,
+      "grupo": "Doidao66",
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/aladdin-doidao66-e-nemesis/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Aladdin",
+      "crcRom": "124D8E4D",
+      "semCabecalho": true,
+      "grupo": "FTR Gamer and Tutors",
+      "versao": "Final",
+      "progresso": 99,
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/aladdin-ftr-gamer-and-tutors/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Alcahest",
+      "crcRom": "870427D0",
+      "semCabecalho": true,
+      "grupo": "Made In Brasil (extinto)",
+      "versao": "1.00",
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/alcahest-made-in-brasil/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Alcahest",
+      "crcRom": "9CC9CC01",
+      "semCabecalho": true,
+      "grupo": "Made In Brasil (extinto)",
+      "versao": "1.00",
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/alcahest-made-in-brasil/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Alien 3",
+      "crcRom": "378613B0",
+      "semCabecalho": true,
+      "grupo": "Hexagon (extinto)",
+      "versao": "1.2",
+      "progresso": 100,
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/alien-3-hexagon/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Alien 3",
+      "crcRom": "98E2AC15",
+      "semCabecalho": true,
+      "grupo": "Hexagon (extinto)",
+      "versao": "1.2",
+      "progresso": 100,
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/alien-3-hexagon/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Alien 3",
+      "crcRom": "378613B0",
+      "semCabecalho": true,
+      "grupo": "World Traduções",
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/alien-3-world-traducoes/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Alien 3",
+      "crcRom": "98E2AC15",
+      "semCabecalho": true,
+      "grupo": "World Traduções",
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/alien-3-world-traducoes/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Alien vs. Predator",
+      "crcRom": "1803CF20",
+      "semCabecalho": true,
+      "grupo": "Grupo de Tradução Português (extinto)",
+      "progresso": 100,
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/alien-vs.-predator-gtp/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Alien vs. Predator",
+      "crcRom": "A31D1F58",
+      "semCabecalho": true,
+      "grupo": "Grupo de Tradução Português (extinto)",
+      "progresso": 100,
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/alien-vs.-predator-gtp/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Animaniacs",
+      "crcRom": "CF0F14D2",
+      "semCabecalho": true,
+      "grupo": "Emuroms Translations (extinto)",
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/animaniacs-emuroms-translations/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Arcade's Revenge",
+      "crcRom": "AE878CCB",
+      "semCabecalho": true,
+      "grupo": "Falsa CBT (Extinta)",
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/arcades-revenge-falsa-cbt/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Arcade's Revenge",
+      "crcRom": "D679058D",
+      "semCabecalho": true,
+      "grupo": "Falsa CBT (Extinta)",
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/arcades-revenge-falsa-cbt/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Arcana",
+      "crcRom": "C891B297",
+      "semCabecalho": true,
+      "grupo": "Hexagon (extinto)",
+      "versao": "1.0",
+      "progresso": 100,
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/arcana-hexagon/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Arkanoid - Doh It Again",
+      "crcRom": "7A8BBAFA",
+      "semCabecalho": true,
+      "grupo": "Portuguese-IT (extinto)",
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/arkanoid-doh-it-again-portuguese-it/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Battle Master - Kyuukyoku no Senshitachi",
+      "crcRom": "DBF76BFD",
+      "semCabecalho": true,
+      "grupo": "FTR Gamer and Tutors",
+      "progresso": 70,
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/battle-master-kyuukyoku-no-senshitachi-ftr-gamer-and-tutors/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Battle Soccer - Field no Hasha",
+      "crcRom": "C54AE0F9",
+      "semCabecalho": true,
+      "grupo": "Trans-Center",
+      "versao": "1.0",
+      "progresso": 100,
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/battle-soccer-field-no-hasha-trans-center/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Battletoads & Double Dragon - The Ultimate Team",
+      "crcRom": "8B18AC01",
+      "semCabecalho": true,
+      "grupo": "BR Games",
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/battletoads-and-double-dragon-the-ultimate-team-br-games/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Battletoads in Battlemaniacs",
+      "crcRom": "617AC925",
+      "semCabecalho": true,
+      "grupo": "Central Brasileira de Traduções (extinto)",
+      "versao": "1.1",
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/battletoads-in-battlemaniacs-cbt/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Biker Mice From Mars",
+      "crcRom": "4E8B2ECB",
+      "semCabecalho": true,
+      "grupo": "Tradu-Roms e Central Games (extinto)",
+      "versao": "1.1",
+      "progresso": 100,
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/biker-mice-from-mars-tradu-roms-e-central-games/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Biker Mice From Mars",
+      "crcRom": "D7F9FEFD",
+      "semCabecalho": true,
+      "grupo": "Tradu-Roms e Central Games (extinto)",
+      "versao": "1.1",
+      "progresso": 100,
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/biker-mice-from-mars-tradu-roms-e-central-games/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Bio Metal",
+      "crcRom": "E901A947",
+      "semCabecalho": true,
+      "grupo": "Games Live",
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/bio-metal-games-live/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Bishoujo Senshi Sailor Moon R",
+      "crcRom": "4229F61D",
+      "semCabecalho": true,
+      "grupo": "Central Made In Brasil (extinto)",
+      "versao": "1.00",
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/bishoujo-senshi-sailor-moon-r-central-mib/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Bishoujo Senshi Sailor Moon R",
+      "crcRom": "4AEE5ABB",
+      "semCabecalho": true,
+      "grupo": "Central Made In Brasil (extinto)",
+      "versao": "1.00",
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/bishoujo-senshi-sailor-moon-r-central-mib/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Blackthorne",
+      "crcRom": "856BEAB1",
+      "semCabecalho": true,
+      "grupo": "Emuroms Translations (extinto)",
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/blackthorne-emuroms-translations/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Blackthorne",
+      "crcRom": "B39AF3FA",
+      "semCabecalho": true,
+      "grupo": "Emuroms Translations (extinto)",
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/blackthorne-emuroms-translations/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Blackthorne",
+      "crcRom": "CFFAAA21",
+      "semCabecalho": true,
+      "grupo": "Emuroms Translations (extinto)",
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/blackthorne-emuroms-translations/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Blackthorne",
+      "crcRom": "856BEAB1",
+      "semCabecalho": true,
+      "grupo": "IPS-HP",
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/blackthorne-ips-hp/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Blackthorne",
+      "crcRom": "B39AF3FA",
+      "semCabecalho": true,
+      "grupo": "IPS-HP",
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/blackthorne-ips-hp/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Blackthorne",
+      "crcRom": "CFFAAA21",
+      "semCabecalho": true,
+      "grupo": "IPS-HP",
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/blackthorne-ips-hp/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Bobby's World",
+      "crcRom": "18BBEE33",
+      "semCabecalho": true,
+      "grupo": "Emunow (extinto)",
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/bobbys-world-emunow/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Bobby's World",
+      "crcRom": "18BBEE33",
+      "semCabecalho": true,
+      "grupo": "Games Live",
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/bobbys-world-games-live/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Bonkers",
+      "crcRom": "597AA981",
+      "semCabecalho": true,
+      "grupo": "ripman",
+      "versao": "Beta1",
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/bonkers-ripman/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Brain Lord",
+      "crcRom": "AC443D87",
+      "semCabecalho": true,
+      "grupo": "Central Brasileira de Traduções (extinto)",
+      "versao": "1.0",
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/brain-lord-cbt/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Brandish",
+      "crcRom": "74F70A0B",
+      "semCabecalho": true,
+      "grupo": "Hexagon (extinto)",
+      "versao": "1.0",
+      "progresso": 100,
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/brandish-hexagon/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Breath of Fire",
+      "crcRom": "C788B696",
+      "semCabecalho": true,
+      "grupo": "Hexagon (extinto)",
+      "versao": "1.1",
+      "progresso": 100,
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/breath-of-fire-hexagon/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Breath of Fire II",
+      "crcRom": "67CDACC5",
+      "semCabecalho": true,
+      "grupo": "Hexagon",
+      "versao": "BETA",
+      "progresso": 90,
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/breath-of-fire-ii-hexagon-e-trans-center/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Bubsy II",
+      "crcRom": "D0D172FA",
+      "semCabecalho": true,
+      "grupo": "ripman",
+      "versao": "Beta1",
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/bubsy-ii-ripman/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Bubsy in - Claws Encounters of the Furred Kind",
+      "crcRom": "444A52C1",
+      "semCabecalho": true,
+      "grupo": "ripman",
+      "versao": "1.0",
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/bubsy-in-claws-encounters-of-the-furred-kind-ripman/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Bugs Bunny - Rabbit Rampage",
+      "crcRom": "832C0CB6",
+      "semCabecalho": true,
+      "grupo": "ripman",
+      "versao": "Beta2",
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/bugs-bunny-rabbit-rampage-ripman/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Captain America and the Avengers",
+      "crcRom": "ACB31F2A",
+      "semCabecalho": true,
+      "grupo": "Monkey's Traduções",
+      "versao": "3.0",
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/captain-america-and-the-avengers-monkeys-traducoes/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Captain America and The Avengers",
+      "crcRom": "456AB5C8",
+      "semCabecalho": true,
+      "grupo": "Tradu Games BR (extinto)",
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/captain-america-and-the-avengers-tradu-games-br/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Captain Commando",
+      "crcRom": "81DB73C7",
+      "semCabecalho": true,
+      "grupo": "BR Games",
+      "versao": "0.1",
+      "progresso": 99,
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/captain-commando-br-games/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Captain Commando",
+      "crcRom": "E5423EB6",
+      "semCabecalho": true,
+      "grupo": "Central Brasileira de Traduções (extinto)",
+      "versao": "1.0",
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/captain-commando-cbt/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Captain Tsubasa V - Hasha no Shougou Campione",
+      "crcRom": "424B6E4F",
+      "semCabecalho": true,
+      "grupo": "OJ_Abreu",
+      "versao": "1.0",
+      "progresso": 100,
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/captain-tsubasa-v-hasha-no-shougou-campione-oj_abreu/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Captain Tsubasa V - Hasha no Shougou Campione",
+      "crcRom": "E2B26D99",
+      "semCabecalho": true,
+      "grupo": "OJ_Abreu",
+      "versao": "1.0",
+      "progresso": 100,
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/captain-tsubasa-v-hasha-no-shougou-campione-oj_abreu/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Castlevania - Dracula X",
+      "crcRom": "7C4887E1",
+      "semCabecalho": true,
+      "grupo": "FTR Gamer and Tutors",
+      "versao": "1.2",
+      "progresso": 90,
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/castlevania-dracula-x-ftr-gamer-and-tutors/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Choplifter III",
+      "crcRom": "788E42C9",
+      "semCabecalho": true,
+      "grupo": "Fábio Pavan",
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/choplifter-iii-fabio-pavan/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Choplifter III",
+      "crcRom": "1D2EAE52",
+      "semCabecalho": true,
+      "grupo": "Monkey's Traduções",
+      "versao": "ALFA",
+      "progresso": 20,
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/choplifter-iii-monkeys-traducoes/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Chrono Trigger",
+      "crcRom": "2D206BF7",
+      "semCabecalho": true,
+      "grupo": "Central Brasileira de Traduções (extinto)",
+      "versao": "1.2",
+      "progresso": 99,
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/chrono-trigger-cbt/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Chrono Trigger",
+      "crcRom": "2D206BF7",
+      "semCabecalho": true,
+      "grupo": "IPS Center (extinto)",
+      "versao": "1.5",
+      "progresso": 100,
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/chrono-trigger-ips-center/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Civilization",
+      "crcRom": "41FDBA82",
+      "semCabecalho": true,
+      "grupo": "BlackThorne",
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/civilization-blackthorne/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Cliffhanger",
+      "crcRom": "12F8A26C",
+      "semCabecalho": true,
+      "grupo": "ripman",
+      "versao": "Beta1",
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/cliffhanger-ripman/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Clock Tower",
+      "crcRom": "CBCD0DAD",
+      "semCabecalho": true,
+      "grupo": "Denver",
+      "versao": "1.0",
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/clock-tower-denver/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Clock Tower",
+      "crcRom": "CBCD0DAD",
+      "semCabecalho": true,
+      "grupo": "Tradu-GameX (extinto)",
+      "versao": "Beta",
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/clock-tower-tradu-gamex/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Contra III - The Alien Wars",
+      "crcRom": "84DA7CFE",
+      "semCabecalho": true,
+      "grupo": "ripman",
+      "versao": "Beta1",
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/contra-iii-the-alien-wars-ripman/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Cool Spot",
+      "crcRom": "44E60E58",
+      "semCabecalho": true,
+      "grupo": "Rangel Oblivion",
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/cool-spot-rangel-oblivion/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Cutthroat Island",
+      "crcRom": "19EA457B",
+      "semCabecalho": true,
+      "grupo": "Monkey's Traduções",
+      "versao": "1.0",
+      "progresso": 100,
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/cutthroat-island-monkeys-traducoes/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Cybernator",
+      "crcRom": "4DFA05B3",
+      "semCabecalho": true,
+      "grupo": "Central Brasileira de Traduções (extinto)",
+      "versao": "1.0",
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/cybernator-cbt/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Cybernator",
+      "crcRom": "4DFA05B3",
+      "semCabecalho": true,
+      "grupo": "Fábio Pavan",
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/cybernator-fabio-pavan/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Daffy Duck - The Marvin Missions",
+      "crcRom": "5F02A044",
+      "semCabecalho": true,
+      "grupo": "Emuroms Translations (extinto)",
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/daffy-duck-the-marvin-missions-emuroms-translations/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Daze Before Christmas",
+      "crcRom": "59909EB5",
+      "semCabecalho": true,
+      "grupo": "Masters Games",
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/daze-before-christmas-masters-games/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Demolition Man",
+      "crcRom": "8AFE2F91",
+      "semCabecalho": true,
+      "grupo": "Makinadomal94",
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/demolition-man-makinadomal94/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Demon's Crest",
+      "crcRom": "E8236AD2",
+      "semCabecalho": true,
+      "grupo": "Hexagon (extinto)",
+      "versao": "1.1",
+      "progresso": 100,
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/demons-crest-hexagon/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Donald Duck no Mahou no Boushi",
+      "crcRom": "1ED5D2FA",
+      "semCabecalho": true,
+      "grupo": "FTR Gamer and Tutors",
+      "progresso": 80,
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/donald-duck-no-mahou-no-boushi-ftr-gamer-and-tutors/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Donkey Kong Country 2 - Diddy's Kong Quest",
+      "crcRom": "006364DB",
+      "semCabecalho": true,
+      "grupo": "BR Games",
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/donkey-kong-country-2-diddys-kong-quest-br-games/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Donkey Kong Country 2 - Diddy's Kong Quest",
+      "crcRom": "4E2D90F4",
+      "semCabecalho": true,
+      "grupo": "FURT (Fórum Unificado de Romhacking e Tradução)",
+      "versao": "1.0",
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/donkey-kong-country-2-diddys-kong-quest-furt/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Donkey Kong Country",
+      "crcRom": "3EAA5697",
+      "semCabecalho": true,
+      "grupo": "Fox Roms (extinto)",
+      "versao": "1.0",
+      "progresso": 100,
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/donkey-kong-country-fox-roms/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Donkey Kong Country",
+      "crcRom": "7A33E836",
+      "semCabecalho": true,
+      "grupo": "Fox Roms (extinto)",
+      "versao": "1.0",
+      "progresso": 100,
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/donkey-kong-country-fox-roms/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Dragon Ball Z - Hyper Dimension",
+      "crcRom": "F4AB1557",
+      "semCabecalho": true,
+      "grupo": "Evil Darkness (extinto)",
+      "progresso": 100,
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/dragon-ball-z-hyper-dimension-evil-darkness/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Dragon Ball Z - Hyper Dimension",
+      "crcRom": "F4AB1557",
+      "semCabecalho": true,
+      "grupo": "Sonic_Spin Translations (extinto)",
+      "progresso": 97,
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/dragon-ball-z-hyper-dimension-sonic_spin-translations/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Dragon Ball Z - Super Butouden",
+      "crcRom": "8C7780BD",
+      "semCabecalho": true,
+      "grupo": "Sonic_Spin Translations (extinto)",
+      "progresso": 98,
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/dragon-ball-z-super-butouden-sonic_spin-translations/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Dragon Ball Z - Super Butouden",
+      "crcRom": "EA7ABAD1",
+      "semCabecalho": true,
+      "grupo": "Sonic_Spin Translations (extinto)",
+      "progresso": 98,
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/dragon-ball-z-super-butouden-sonic_spin-translations/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Dragon Ball Z - Super Saiya Densetsu",
+      "crcRom": "ADE7B968",
+      "semCabecalho": true,
+      "grupo": "Bocafig Translations (extinto)",
+      "versao": "1.0",
+      "progresso": 98,
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/dragon-ball-z-super-saiya-densetsu-bocafig-translations/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Dragon Ball Z - Super Saiya Densetsu",
+      "crcRom": "ADE7B968",
+      "semCabecalho": true,
+      "grupo": "Emuway (Hideway, extinto)",
+      "versao": "1.0",
+      "progresso": 18,
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/dragon-ball-z-super-saiya-densetsu-emuway/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Dragon Ball Z - Ultime Menace",
+      "crcRom": "593EEFE0",
+      "semCabecalho": true,
+      "grupo": "Sonic_Spin Translations (extinto)",
+      "progresso": 98,
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/dragon-ball-z-ultime-menace-sonic_spin-translations/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Dragon Ball Z - Ultime Menace",
+      "crcRom": "CBFDE2D0",
+      "semCabecalho": true,
+      "grupo": "Sonic_Spin Translations (extinto)",
+      "progresso": 98,
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/dragon-ball-z-ultime-menace-sonic_spin-translations/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Dragon Quest I & II",
+      "crcRom": "98BB6853",
+      "semCabecalho": true,
+      "grupo": "Evilteam Traduções e RPGOne",
+      "versao": "1.0",
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/dragon-quest-i-and-ii-evilteam-traducoes-e-rpgone/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Dragon - The Bruce Lee Story",
+      "crcRom": "407C5C24",
+      "semCabecalho": true,
+      "grupo": "Gilvan666",
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/dragon-the-bruce-lee-story-gilvan666/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Dragon's Lair",
+      "crcRom": "304FDB92",
+      "semCabecalho": true,
+      "grupo": "ripman",
+      "versao": "1.0",
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/dragons-lair-ripman/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "E.V.O. - Search for Eden",
+      "crcRom": "DD49911E",
+      "semCabecalho": true,
+      "grupo": "Portuguese-IT (extinto)",
+      "versao": "1.00",
+      "progresso": 100,
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/e.v.o.-search-for-eden-portuguese-it/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "E.V.O. - Search for Eden",
+      "crcRom": "DD49911E",
+      "semCabecalho": true,
+      "grupo": "Titulus (extinto)",
+      "versao": "1.2",
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/e.v.o.-search-for-eden-titulus/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Earthbound",
+      "crcRom": "AF607132",
+      "semCabecalho": true,
+      "grupo": "Earthbound Brasil",
+      "versao": "1.0",
+      "progresso": 100,
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/earthbound-earthbound-brasil/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Earthbound",
+      "crcRom": "DC9BB451",
+      "semCabecalho": true,
+      "grupo": "Earthbound Brasil",
+      "versao": "1.0",
+      "progresso": 100,
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/earthbound-earthbound-brasil/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Earthworm Jim 2",
+      "crcRom": "393DE197",
+      "semCabecalho": true,
+      "grupo": "ripman",
+      "versao": "1.0",
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/earthworm-jim-2-ripman/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "F-Zero",
+      "crcRom": "F1D8F5DA",
+      "semCabecalho": true,
+      "grupo": "FTR Gamer and Tutors",
+      "progresso": 60,
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/f-zero-ftr-gamer-and-tutors/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "FIFA International Soccer",
+      "crcRom": "A350821A",
+      "semCabecalho": true,
+      "grupo": "Tradu-Roms",
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/fifa-international-soccer-tradu-roms/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Final Fantasy II",
+      "crcRom": "23084FCD",
+      "semCabecalho": true,
+      "grupo": "Hexagon (extinto)",
+      "versao": "1.0",
+      "progresso": 100,
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/final-fantasy-ii-hexagon/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Final Fantasy II",
+      "crcRom": "65D0A825",
+      "semCabecalho": true,
+      "grupo": "Hexagon (extinto)",
+      "versao": "1.0",
+      "progresso": 100,
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/final-fantasy-ii-hexagon/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Final Fantasy III",
+      "crcRom": "A27F1C7A",
+      "semCabecalho": true,
+      "grupo": "Emuroms Translations (extinto)",
+      "versao": "0.90 (Alfa)",
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/final-fantasy-iii-emuroms-translations/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Final Fantasy III",
+      "crcRom": "C0FA0464",
+      "semCabecalho": true,
+      "grupo": "Emuroms Translations (extinto)",
+      "versao": "0.90 (Alfa)",
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/final-fantasy-iii-emuroms-translations/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Final Fantasy III",
+      "crcRom": "A27F1C7A",
+      "semCabecalho": true,
+      "grupo": "Grupo de Tradução Português (extinto)",
+      "versao": "1.11",
+      "progresso": 100,
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/final-fantasy-iii-gtp/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Final Fantasy III",
+      "crcRom": "C0FA0464",
+      "semCabecalho": true,
+      "grupo": "Grupo de Tradução Português (extinto)",
+      "versao": "1.11",
+      "progresso": 100,
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/final-fantasy-iii-gtp/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Final Fantasy III",
+      "crcRom": "A27F1C7A",
+      "semCabecalho": true,
+      "grupo": "Portrad (extinto)",
+      "progresso": 40,
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/final-fantasy-iii-portrad/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Final Fantasy III",
+      "crcRom": "C0FA0464",
+      "semCabecalho": true,
+      "grupo": "Portrad (extinto)",
+      "progresso": 40,
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/final-fantasy-iii-portrad/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Final Fantasy V",
+      "crcRom": "C1BC267D",
+      "semCabecalho": true,
+      "grupo": "Central Brasileira de Traduções (extinto)",
+      "versao": "1.3",
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/final-fantasy-v-cbt/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Final Fight 2",
+      "crcRom": "8C37FF55",
+      "semCabecalho": true,
+      "grupo": "Tradu-GameX (extinto)",
+      "versao": "1.0",
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/final-fight-2-tradu-gamex/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Final Fight 3",
+      "crcRom": "A916E708",
+      "semCabecalho": true,
+      "grupo": "ripman",
+      "versao": "0.5.1",
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/final-fight-3-ripman/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Final Fight",
+      "crcRom": "4CAB21DB",
+      "semCabecalho": true,
+      "grupo": "Emunow (extinto)",
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/final-fight-emunow/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Final Fight Guy",
+      "crcRom": "BC1AE3C2",
+      "semCabecalho": true,
+      "grupo": "IPS Point (extinto)",
+      "progresso": 98,
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/final-fight-guy-ips-point/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Final Fight",
+      "crcRom": "4CAB21DB",
+      "semCabecalho": true,
+      "grupo": "IPS-HP",
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/final-fight-ips-hp/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Firepower 2000",
+      "crcRom": "327416D4",
+      "semCabecalho": true,
+      "grupo": "ripman",
+      "versao": "Beta1",
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/firepower-2000-ripman/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Flashback - The Quest for Identity",
+      "crcRom": "5DAFAC3E",
+      "semCabecalho": true,
+      "grupo": "Central Brasileira de Traduções (extinto)",
+      "versao": "1.0",
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/flashback-the-quest-for-identity-cbt/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Front Mission",
+      "crcRom": "FE27E061",
+      "semCabecalho": true,
+      "grupo": "Tramulação (extinto)",
+      "progresso": 97,
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/front-mission-tramulacao/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Go Go Ackman",
+      "crcRom": "26FB2D11",
+      "semCabecalho": true,
+      "grupo": "E2P Traduções (extinto)",
+      "versao": "1.0",
+      "progresso": 100,
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/go-go-ackman-e2p-traducoes/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Goof Troop",
+      "crcRom": "4AAFA462",
+      "semCabecalho": true,
+      "grupo": "Emuroms (extinto)",
+      "versao": "1.0",
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/goof-troop-emuroms-translations/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Goof Troop",
+      "crcRom": "4AAFA462",
+      "semCabecalho": true,
+      "grupo": "Monkey's Traduções",
+      "versao": "1.0",
+      "progresso": 99,
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/goof-troop-monkeys-traducoes/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Goof Troop",
+      "crcRom": "4AAFA462",
+      "semCabecalho": true,
+      "grupo": "Tradu-Roms",
+      "progresso": 100,
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/goof-troop-tradu-roms/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "GP-1 Part II",
+      "crcRom": "A9014E12",
+      "semCabecalho": true,
+      "grupo": "Jamis Casusa da Silva",
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/gp-1-part-ii-jamis/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Gradius III",
+      "crcRom": "CD973979",
+      "semCabecalho": true,
+      "grupo": "smartcelo3",
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/gradius-iii-smartcelo3/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Gunman's Proof",
+      "crcRom": "AF415C24",
+      "semCabecalho": true,
+      "grupo": "E2P Traduções (extinto)",
+      "versao": "1.01",
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/gunmans-proof-e2p-traducoes/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Hamelin no Violin Hiki",
+      "crcRom": "FB500926",
+      "semCabecalho": true,
+      "grupo": "Hexagon (extinto)",
+      "versao": "1.01",
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/hamelin-no-violin-hiki-hexagon/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Harley's Humongous Adventure",
+      "crcRom": "91E0C960",
+      "semCabecalho": true,
+      "grupo": "ripman",
+      "versao": "Beta1",
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/harleys-humongous-adventure-ripman/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Harvest Moon",
+      "crcRom": "F829129E",
+      "semCabecalho": true,
+      "grupo": "BR Translations (extinto)",
+      "progresso": 70,
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/harvest-moon-br-translations/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Harvest Moon",
+      "crcRom": "F829129E",
+      "semCabecalho": true,
+      "grupo": "Hexagon (extinto)",
+      "versao": "1.0",
+      "progresso": 100,
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/harvest-moon-hexagon/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Hyper V-Ball",
+      "crcRom": "7D179E21",
+      "semCabecalho": true,
+      "grupo": "Falsa CBT (Extinta)",
+      "versao": "1.0",
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/hyper-v-ball-falsa-cbt/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Illusion of Gaia",
+      "crcRom": "1C3848C0",
+      "semCabecalho": true,
+      "grupo": "Hyllian",
+      "versao": "beta",
+      "progresso": 80,
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/illusion-of-gaia-hyllian/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Inazuma Serve da!! Super Beach Volley",
+      "crcRom": "879EDEE8",
+      "semCabecalho": true,
+      "grupo": "IPS-HP (extinto)",
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/inazuma-serve-da-super-beach-volley-ips-hp/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Inazuma Serve da!! Super Beach Volley",
+      "crcRom": "879EDEE8",
+      "semCabecalho": true,
+      "grupo": "Thirteen Traduções (extinto)",
+      "progresso": 100,
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/inazuma-serve-da-super-beach-volley-thirteen-traducoes/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Inindo - Way of the Ninja",
+      "crcRom": "543F3327",
+      "semCabecalho": true,
+      "grupo": "Elveskz",
+      "versao": "3.7",
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/inindo-way-of-the-ninja-elveskz/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Iron Commando",
+      "crcRom": "D967299D",
+      "semCabecalho": true,
+      "grupo": "Carlson",
+      "versao": "1.0",
+      "progresso": 80,
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/iron-commando-carlson/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Joe & Mac 2 - Lost in the Tropics",
+      "crcRom": "0C3B4201",
+      "semCabecalho": true,
+      "grupo": "DarkLink e denim",
+      "versao": "Beta",
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/joe-and-mac-2-lost-in-the-tropics-darklink-e-denim/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Jurassic Park 2 - The Chaos Continues",
+      "crcRom": "8A926D1A",
+      "semCabecalho": true,
+      "grupo": "Central de Traduções (extinto)",
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/jurassic-park-2-the-chaos-continues-central-de-traducoes/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Kendo Rage",
+      "crcRom": "D1048918",
+      "semCabecalho": true,
+      "grupo": "Tradu-GameX (extinto)",
+      "versao": "1.0",
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/kendo-rage-tradu-gamex/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Killer Instinct",
+      "crcRom": "252C1DA7",
+      "semCabecalho": true,
+      "grupo": "Rangel Oblivion",
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/killer-instinct-rangel-oblivion/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "King Arthur's World",
+      "crcRom": "CF00D401",
+      "semCabecalho": true,
+      "grupo": "Portuguese-IT (extinto)",
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/king-arthurs-world-portuguese-it/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Knights of the Round",
+      "crcRom": "AAA82126",
+      "semCabecalho": true,
+      "grupo": "Monkey's Traduções",
+      "versao": "1.1",
+      "progresso": 100,
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/knights-of-the-round-monkeys-traducoes/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Lamborghini - American Challenge",
+      "crcRom": "263178B2",
+      "semCabecalho": true,
+      "grupo": "Cater (extinto)",
+      "progresso": 100,
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/lamborghini-american-challenge-cater/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Lamborghini - American Challenge",
+      "crcRom": "D2FB701B",
+      "semCabecalho": true,
+      "grupo": "Cater (extinto)",
+      "progresso": 100,
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/lamborghini-american-challenge-cater/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Legend",
+      "crcRom": "0A6DD870",
+      "semCabecalho": true,
+      "grupo": "ripman",
+      "versao": "1.0",
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/legend-ripman/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Lemmings",
+      "crcRom": "AEBADCEF",
+      "semCabecalho": true,
+      "grupo": "Central de Traduções (extinto)",
+      "versao": "0.9",
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/lemmings-central-de-traducoes/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Looney Tunes B-Ball",
+      "crcRom": "6D3BC96F",
+      "semCabecalho": true,
+      "grupo": "ripman",
+      "versao": "Beta1",
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/looney-tunes-b-ball-ripman/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Lufia & The Fortress of Doom",
+      "crcRom": "5E1AA1A6",
+      "semCabecalho": true,
+      "grupo": "Fórum Unificado de Romhacking e Tradução",
+      "versao": "1.0",
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/lufia-and-the-fortress-of-doom-fut/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Magic Knight Rayearth",
+      "crcRom": "EDE4B627",
+      "semCabecalho": true,
+      "grupo": "IPS Center (extinto)",
+      "versao": "1.01 (1.1)",
+      "progresso": 100,
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/magic-knight-rayearth-ips-center/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Magic Knight Rayearth",
+      "crcRom": "EDE4B627",
+      "semCabecalho": true,
+      "grupo": "Monkey's Traduções",
+      "versao": "1.0",
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/magic-knight-rayearth-monkeys-traducoes/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Magic Knight Rayearth",
+      "crcRom": "EDE4B627",
+      "semCabecalho": true,
+      "grupo": "Tradu-Roms",
+      "progresso": 80,
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/magic-knight-rayearth-tradu-roms/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Marvel Super Heroes - War of the Gems",
+      "crcRom": "00AF56E8",
+      "semCabecalho": true,
+      "grupo": "Emuroms (extinto)",
+      "progresso": 95,
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/marvel-super-heroes-war-of-the-gems-emuroms/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Mega Man VII",
+      "crcRom": "03579738",
+      "semCabecalho": true,
+      "grupo": "BR Tradu (extinto)",
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/mega-man-vii-br-tradu/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Mega Man VII",
+      "crcRom": "2D947536",
+      "semCabecalho": true,
+      "grupo": "BR Tradu (extinto)",
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/mega-man-vii-br-tradu/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Mega Man VII",
+      "crcRom": "2D947536",
+      "semCabecalho": true,
+      "grupo": "Diogo Ribeiro",
+      "versao": "1.0",
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/mega-man-vii-diogo-ribeiro/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Mega Man VII",
+      "crcRom": "03579738",
+      "semCabecalho": true,
+      "grupo": "B-Man's Hideway 99 (originalmente) e Emuway (ambos extintos)",
+      "versao": "1.0",
+      "progresso": 100,
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/mega-man-vii-emuway/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Mega Man VII",
+      "crcRom": "2D947536",
+      "semCabecalho": true,
+      "grupo": "B-Man's Hideway 99 (originalmente) e Emuway (ambos extintos)",
+      "versao": "1.0",
+      "progresso": 100,
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/mega-man-vii-emuway/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Mega Man VII",
+      "crcRom": "2D947536",
+      "semCabecalho": true,
+      "grupo": "Ovelha Traduções",
+      "versao": "1.0.4",
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/mega-man-vii-ovelha-traducoes/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Mega Man VII",
+      "crcRom": "2D947536",
+      "semCabecalho": true,
+      "grupo": "spyblack",
+      "versao": "1.0",
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/mega-man-vii-trans-center-e-monkeys-traducoes/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Mega Man X 2",
+      "crcRom": "947B0355",
+      "semCabecalho": true,
+      "grupo": "BR Games",
+      "versao": "1.0",
+      "progresso": 100,
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/mega-man-x-2-br-games/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Mega Man X 2",
+      "crcRom": "947B0355",
+      "semCabecalho": true,
+      "grupo": "Disco Voador Romhacking",
+      "versao": "2.0",
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/mega-man-x-2-disco-voador-romhacking/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Mega Man X 2",
+      "crcRom": "947B0355",
+      "semCabecalho": true,
+      "grupo": "E2P Traduções (extinto)",
+      "versao": "1.5",
+      "progresso": 100,
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/mega-man-x-2-e2p-traducoes/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Mega Man X 2",
+      "crcRom": "947B0355",
+      "semCabecalho": true,
+      "grupo": "Tradu-Roms",
+      "progresso": 100,
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/mega-man-x-2-tradu-roms/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Mega Man X 2",
+      "crcRom": "947B0355",
+      "semCabecalho": true,
+      "grupo": "Zero-X",
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/mega-man-x-2-zero-x/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Mega Man X 3",
+      "crcRom": "FA0FE671",
+      "semCabecalho": true,
+      "grupo": "Emuway (extinto)",
+      "versao": "0.1",
+      "progresso": 93,
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/mega-man-x-3-emuway/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Mega Man X 3",
+      "crcRom": "FA0FE671",
+      "semCabecalho": true,
+      "grupo": "Tradu-Roms",
+      "progresso": 100,
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/mega-man-x-3-tradu-roms/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Mega Man X",
+      "crcRom": "1033EBA4",
+      "semCabecalho": true,
+      "grupo": "BR Games",
+      "versao": "1.0",
+      "progresso": 100,
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/mega-man-x-br-games/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Mega Man X",
+      "crcRom": "DED53C64",
+      "semCabecalho": true,
+      "grupo": "Brazillian Warriors",
+      "versao": "1.2",
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/mega-man-x-brazillian-warriors/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Mega Man X",
+      "crcRom": "1033EBA4",
+      "semCabecalho": true,
+      "grupo": "Emuroms (extinto)",
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/mega-man-x-emuroms/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Mega Man X",
+      "crcRom": "1033EBA4",
+      "semCabecalho": true,
+      "grupo": "B-Man's Hideway 99 (originalmente) e Emuway (ambos extintos)",
+      "versao": "1.0",
+      "progresso": 100,
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/mega-man-x-emuway/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Mega Man X",
+      "crcRom": "1033EBA4",
+      "semCabecalho": true,
+      "grupo": "TransFac (extinto)",
+      "versao": "1.0",
+      "progresso": 100,
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/mega-man-x-transfac/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Metal Warriors",
+      "crcRom": "F2AB92D4",
+      "semCabecalho": true,
+      "grupo": "Romhack BR (extinto)",
+      "versao": "1.1",
+      "progresso": 100,
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/metal-warriors-romhack-br/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Mickey Mania - The Timeless Adventures of Mickey Mouse",
+      "crcRom": "08806B5B",
+      "semCabecalho": true,
+      "grupo": "Alessandro",
+      "versao": "1.0",
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/mickey-mania-the-timeless-adventures-of-mickey-mouse-alessandro/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Mickey Mania - The Timeless Adventures of Mickey Mouse",
+      "crcRom": "341F8B8E",
+      "semCabecalho": true,
+      "grupo": "Alessandro",
+      "versao": "1.0",
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/mickey-mania-the-timeless-adventures-of-mickey-mouse-alessandro/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Mickey Mania - The Timeless Adventures of Mickey Mouse",
+      "crcRom": "75FDDF27",
+      "semCabecalho": true,
+      "grupo": "Alessandro",
+      "versao": "1.0",
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/mickey-mania-the-timeless-adventures-of-mickey-mouse-alessandro/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Mickey to Donald - Magical Adventure 3",
+      "crcRom": "32EEA1E9",
+      "semCabecalho": true,
+      "grupo": "Games Live",
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/mickey-to-donald-magical-adventure-3-games-live/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Monstania",
+      "crcRom": "F3887022",
+      "semCabecalho": true,
+      "grupo": "Hexagon (extinto)",
+      "versao": "1.02",
+      "progresso": 100,
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/monstania-hexagon/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Mortal Kombat 3",
+      "crcRom": "4E6AF725",
+      "semCabecalho": true,
+      "grupo": "Rangel Oblivion",
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/mortal-kombat-3-rangel-oblivion/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Mortal Kombat",
+      "crcRom": "DEF42945",
+      "semCabecalho": true,
+      "grupo": "Fábio Pavan",
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/mortal-kombat-fabio-pavan/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Mortal Kombat II",
+      "crcRom": "70BB5513",
+      "semCabecalho": true,
+      "grupo": "ripman",
+      "versao": "0.5",
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/mortal-kombat-ii-ripman/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Mortal Kombat",
+      "crcRom": "A81657D3",
+      "semCabecalho": true,
+      "grupo": "Vyktor Gaiden",
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/mortal-kombat-vyktor-gaiden/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "NBA Hang Time",
+      "crcRom": "262CE76B",
+      "semCabecalho": true,
+      "grupo": "Nintendo BR",
+      "versao": "1.0",
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/nba-hang-time-nintendo-br/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Ninja Gaiden Trilogy",
+      "crcRom": "066FE797",
+      "semCabecalho": true,
+      "grupo": "BR Games",
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/ninja-gaiden-trilogy-br-games/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Ninja Gaiden Trilogy",
+      "crcRom": "94ADFF6B",
+      "semCabecalho": true,
+      "grupo": "BR Games",
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/ninja-gaiden-trilogy-br-games/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Ogre Battle - The March of the Black Queen",
+      "crcRom": "ACFDB7B8",
+      "semCabecalho": true,
+      "grupo": "Astato",
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/ogre-battle-the-march-of-the-black-queen-astato/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Ogre Battle - The March of the Black Queen",
+      "crcRom": "ACFDB7B8",
+      "semCabecalho": true,
+      "grupo": "Nintendo BR",
+      "versao": "TESTE",
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/ogre-battle-the-march-of-the-black-queen-nintendo-br/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Panic in Nakayoshi World",
+      "crcRom": "7AC3C0C6",
+      "semCabecalho": true,
+      "grupo": "Bocafig Translations (extinto)",
+      "versao": "1.01",
+      "progresso": 100,
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/panic-in-nakayoshi-world-bocafig-translations/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Paperboy 2",
+      "crcRom": "C85AA66A",
+      "semCabecalho": true,
+      "grupo": "ripman",
+      "versao": "1.0",
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/paperboy-2-ripman/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Parodius - Non-Sense Fantasy",
+      "crcRom": "6FFA308C",
+      "semCabecalho": true,
+      "grupo": "FTR Gamer and Tutors",
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/parodius-non-sense-fantasy-ftr-gamer-and-tutors/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Popeye - Ijiwaru Majo Sea Hag no Maki",
+      "crcRom": "F5BFCD90",
+      "semCabecalho": true,
+      "grupo": "ripman",
+      "versao": "Beta2",
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/popeye-ijiwaru-majo-sea-hag-no-maki-ripman/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Popeye - Ijiwaru Majo Sea Hag no Maki",
+      "crcRom": "F9171003",
+      "semCabecalho": true,
+      "grupo": "ripman",
+      "versao": "Beta2",
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/popeye-ijiwaru-majo-sea-hag-no-maki-ripman/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Pop'n Twinbee",
+      "crcRom": "588A9707",
+      "semCabecalho": true,
+      "grupo": "ripman",
+      "versao": "0.5",
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/popn-twinbee-ripman/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Prince of Persia",
+      "crcRom": "320562C3",
+      "semCabecalho": true,
+      "grupo": "Mattos",
+      "versao": "1.01",
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/prince-of-persia-mattos/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Prince of Persia",
+      "crcRom": "891BB2BB",
+      "semCabecalho": true,
+      "grupo": "Mattos",
+      "versao": "1.01",
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/prince-of-persia-mattos/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Prince of Persia",
+      "crcRom": "320562C3",
+      "semCabecalho": true,
+      "grupo": "Portuguese-IT (extinto)",
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/prince-of-persia-portuguese-it/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Prince of Persia",
+      "crcRom": "891BB2BB",
+      "semCabecalho": true,
+      "grupo": "Portuguese-IT (extinto)",
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/prince-of-persia-portuguese-it/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Radical Dreamers - Nusumenai Houseki",
+      "crcRom": "660B8CC4",
+      "semCabecalho": true,
+      "grupo": "Central de Traduções (extinto)",
+      "versao": "Demo",
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/radical-dreamers-nusumenai-houseki-central-de-traducoes/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Ranma Nibunnoichi - Aka Neko Dan Teki Hihou",
+      "crcRom": "B473F453",
+      "semCabecalho": true,
+      "grupo": "Hexagon (extinto)",
+      "versao": "1.11",
+      "progresso": 100,
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/ranma-nibunnoichi-aka-neko-dan-teki-hihou-hexagon/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Rock N' Roll Racing",
+      "crcRom": "2E47F7D7",
+      "semCabecalho": true,
+      "grupo": "BR Games",
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/rock-n-roll-racing-br-games/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Rock N' Roll Racing",
+      "crcRom": "7D06F473",
+      "semCabecalho": true,
+      "grupo": "Brazilian Warriors",
+      "versao": "Beta",
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/rock-n-roll-racing-brazilian-warriors/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Rock N' Roll Racing",
+      "crcRom": "2E47F7D7",
+      "semCabecalho": true,
+      "grupo": "Emuroms (extinto)",
+      "versao": "1.00",
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/rock-n-roll-racing-emuroms/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Rock N' Roll Racing",
+      "crcRom": "2E47F7D7",
+      "semCabecalho": true,
+      "grupo": "Translation Masters Team (extinto)",
+      "progresso": 100,
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/rock-n-roll-racing-tmt/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Rockman & Forte",
+      "crcRom": "5047E0D4",
+      "semCabecalho": true,
+      "grupo": "B-Man's Hideway 99 (originalmente) e Emuway (ambos extintos)",
+      "versao": "1.0",
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/rockman-and-forte-emuway/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Rockman & Forte",
+      "crcRom": "5047E0D4",
+      "semCabecalho": true,
+      "grupo": "Hexagon (extinto)",
+      "versao": "1.0",
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/rockman-and-forte-hexagon/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Rockman & Forte",
+      "crcRom": "5047E0D4",
+      "semCabecalho": true,
+      "grupo": "RodrigoX4",
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/rockman-and-forte-rodrigox4/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Rockman & Forte",
+      "crcRom": "5047E0D4",
+      "semCabecalho": true,
+      "grupo": "spyblack",
+      "versao": "1.0",
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/rockman-and-forte-trans-center-e-monkeys-traducoes/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Romancing SaGa 3",
+      "crcRom": "5263D883",
+      "semCabecalho": true,
+      "grupo": "hakerdaniel",
+      "progresso": 1,
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/romancing-saga-3-hakerdaniel/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Romancing SaGa 3",
+      "crcRom": "5399BDDB",
+      "semCabecalho": true,
+      "grupo": "hakerdaniel",
+      "progresso": 1,
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/romancing-saga-3-hakerdaniel/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Rushing Beat",
+      "crcRom": "A6F0693D",
+      "semCabecalho": true,
+      "grupo": "ripman",
+      "versao": "1.0.1",
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/rushing-beat-ripman/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Scooby-Doo Mystery",
+      "crcRom": "67DCB643",
+      "semCabecalho": true,
+      "grupo": "Romhack BR (extinto)",
+      "versao": "1.0",
+      "progresso": 100,
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/scooby-doo-mystery-romhack-br/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Scooby-Doo Mystery",
+      "crcRom": "98D7611E",
+      "semCabecalho": true,
+      "grupo": "Romhack BR (extinto)",
+      "versao": "1.0",
+      "progresso": 100,
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/scooby-doo-mystery-romhack-br/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Secret of Mana",
+      "crcRom": "D0176B24",
+      "semCabecalho": true,
+      "grupo": "Central Brasileira de Traduções (extinto)",
+      "versao": "1.4",
+      "progresso": 100,
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/secret-of-mana-cbt/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Secret of the Stars",
+      "crcRom": "EF968ED1",
+      "semCabecalho": true,
+      "grupo": "Bocafig Translations (extinto)",
+      "versao": "1.21",
+      "progresso": 100,
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/secret-of-the-stars-bocafig-translations/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Seiken Densetsu 3",
+      "crcRom": "863ED0B8",
+      "semCabecalho": true,
+      "grupo": "Hexagon (extinto)",
+      "versao": "Beta5",
+      "progresso": 99,
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/seiken-densetsu-3-hexagon/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Separation Anxiety",
+      "crcRom": "919C509D",
+      "semCabecalho": true,
+      "grupo": "Thirteen Traduções (extinto)",
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/separation-anxiety-thirteen-traducoes/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Separation Anxiety",
+      "crcRom": "CD274974",
+      "semCabecalho": true,
+      "grupo": "Thirteen Traduções (extinto)",
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/separation-anxiety-thirteen-traducoes/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Shin Kidou Senki Gundam Wing - Endless Duel",
+      "crcRom": "C0AECDCA",
+      "semCabecalho": true,
+      "grupo": "E2P Traduções (extinto)",
+      "versao": "0.80",
+      "progresso": 80,
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/shin-kidou-senki-gundam-wing-endless-duel-e2p-traducoes/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Side Pocket",
+      "crcRom": "597C2BFE",
+      "semCabecalho": true,
+      "grupo": "ripman",
+      "versao": "1.0.2",
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/side-pocket-ripman/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Sim City",
+      "crcRom": "8AEDD3A1",
+      "semCabecalho": true,
+      "grupo": "Brazilian Warriors",
+      "versao": "0.2",
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/sim-city-brazilian-warriors/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Sim City",
+      "crcRom": "81D85180",
+      "semCabecalho": true,
+      "grupo": "Tradu-GameX (extinto)",
+      "versao": "1.0",
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/sim-city-tradu-gamex/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Sim City",
+      "crcRom": "8AEDD3A1",
+      "semCabecalho": true,
+      "grupo": "Tradu-GameX (extinto)",
+      "versao": "1.0",
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/sim-city-tradu-gamex/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Skyblazer",
+      "crcRom": "1594A363",
+      "semCabecalho": true,
+      "grupo": "Central Brasileira de Traduções (extinto)",
+      "versao": "1.2 (correção da 1.0)",
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/skyblazer-cbt/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Skyblazer",
+      "crcRom": "F13B00B0",
+      "semCabecalho": true,
+      "grupo": "Chicoso",
+      "versao": "1.0",
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/skyblazer-chicoso/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Soldiers of Fortune",
+      "crcRom": "CF719A93",
+      "semCabecalho": true,
+      "grupo": "Anime Games (originalmente) e Tradu-GameX (extinto)",
+      "versao": "1.0???",
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/soldiers-of-fortune-tradu-gamex/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Sonic the Hedgehog",
+      "crcRom": "07136575",
+      "semCabecalho": true,
+      "grupo": "EmuBrazil (extinto)",
+      "versao": "1.0",
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/sonic-the-hedgehog-emubrazil/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Sonic the Hedgehog",
+      "crcRom": "4543DD75",
+      "semCabecalho": true,
+      "grupo": "EmuBrazil (extinto)",
+      "versao": "1.0",
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/sonic-the-hedgehog-emubrazil/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Sonic the Hedgehog",
+      "crcRom": "6B9C71A9",
+      "semCabecalho": true,
+      "grupo": "EmuBrazil (extinto)",
+      "versao": "1.0",
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/sonic-the-hedgehog-emubrazil/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Sonic the Hedgehog",
+      "crcRom": "80E548A2",
+      "semCabecalho": true,
+      "grupo": "EmuBrazil (extinto)",
+      "versao": "1.0",
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/sonic-the-hedgehog-emubrazil/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Sonic the Hedgehog",
+      "crcRom": "E0073E60",
+      "semCabecalho": true,
+      "grupo": "EmuBrazil (extinto)",
+      "versao": "1.0",
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/sonic-the-hedgehog-emubrazil/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Sonic the Hedgehog",
+      "crcRom": "E2DBAD76",
+      "semCabecalho": true,
+      "grupo": "EmuBrazil (extinto)",
+      "versao": "1.0",
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/sonic-the-hedgehog-emubrazil/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Space Ace",
+      "crcRom": "F4BB0888",
+      "semCabecalho": true,
+      "grupo": "EmuBrazil (extinto)",
+      "versao": "1.0",
+      "progresso": 100,
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/space-ace-emubrazil/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Sparkster",
+      "crcRom": "40D11C94",
+      "semCabecalho": true,
+      "grupo": "ripman",
+      "versao": "Beta1",
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/sparkster-ripman/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Spawn",
+      "crcRom": "0CA0B84F",
+      "semCabecalho": true,
+      "grupo": "Trans-Center",
+      "versao": "1.3",
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/spawn-trans-center/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Spawn",
+      "crcRom": "4E1DAFD0",
+      "semCabecalho": true,
+      "grupo": "Trans-Center",
+      "versao": "1.3",
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/spawn-trans-center/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Spell Craft",
+      "crcRom": "3DAEA8A1",
+      "semCabecalho": true,
+      "grupo": "Tramulação (extinto)",
+      "progresso": 100,
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/spell-craft-tramulacao/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Star Fox",
+      "crcRom": "0BAE0941",
+      "semCabecalho": true,
+      "grupo": "Central Brasileira de Traduções (extinto)",
+      "versao": "1.0",
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/star-fox-cbt/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Star Fox",
+      "crcRom": "0BAE0941",
+      "semCabecalho": true,
+      "grupo": "Emuroms (extinto)",
+      "versao": "1.00",
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/star-fox-emuroms/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Star Fox",
+      "crcRom": "0BAE0941",
+      "semCabecalho": true,
+      "grupo": "Translation Masters Team (extinto)",
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/star-fox-tmt/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Street Fighter II - The World Warrior",
+      "crcRom": "BC3DCD9D",
+      "semCabecalho": true,
+      "grupo": "Guto Traduções (extinto)",
+      "progresso": 100,
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/street-fighter-ii-the-world-warrior-guto-traducoes/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Street Fighter II Turbo - Hyper Fighting",
+      "crcRom": "A3EE22E5",
+      "semCabecalho": true,
+      "grupo": "Rangel Oblivion",
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/street-fighter-ii-turbo-hyper-fighting-rangel-oblivion/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Street Racer",
+      "crcRom": "63E8B7D5",
+      "semCabecalho": true,
+      "grupo": "ripman",
+      "versao": "1.0",
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/street-racer-ripman/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Sunset Riders",
+      "crcRom": "52ADA404",
+      "semCabecalho": true,
+      "grupo": "BR Games",
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/sunset-riders-br-games/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Sunset Riders",
+      "crcRom": "65287D3A",
+      "semCabecalho": true,
+      "grupo": "BR Games",
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/sunset-riders-br-games/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Sunset Riders",
+      "crcRom": "52ADA404",
+      "semCabecalho": true,
+      "grupo": "FTR Gamer and Tutors",
+      "progresso": 95,
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/sunset-riders-ftr-gamer-and-tutors/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Sunset Riders",
+      "crcRom": "64EDFC5D",
+      "semCabecalho": true,
+      "grupo": "Traductor Sama",
+      "versao": "0.8",
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/sunset-riders-marverick-union-e-masters-games/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Sunset Riders",
+      "crcRom": "52ADA404",
+      "semCabecalho": true,
+      "grupo": "ripman",
+      "versao": "Beta2",
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/sunset-riders-ripman/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Super Bomberman 2",
+      "crcRom": "3A3A1D61",
+      "semCabecalho": true,
+      "grupo": "Nintendo BR",
+      "versao": "1.1",
+      "progresso": 100,
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/super-bomberman-2-nintendo-br/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Super Castlevania IV",
+      "crcRom": "B64FFB12",
+      "semCabecalho": true,
+      "grupo": "Emunow (extinto)",
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/super-castlevania-iv-emunow/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Super Castlevania IV",
+      "crcRom": "B64FFB12",
+      "semCabecalho": true,
+      "grupo": "Grupo de Tradução Português (extinto)",
+      "progresso": 90,
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/super-castlevania-iv-gtp/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Super Mario Kart",
+      "crcRom": "CD80DB86",
+      "semCabecalho": true,
+      "grupo": "FTR Gamer and Tutors",
+      "progresso": 70,
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/super-mario-kart-ftr-gamer-and-tutors/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Super Mario RPG - Legend of the Seven Stars",
+      "crcRom": "1B8A0625",
+      "semCabecalho": true,
+      "grupo": "BR Games",
+      "versao": "1.0 fix-2",
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/super-mario-rpg-legend-of-the-seven-stars-br-games/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Super Mario RPG - Legend of the Seven Stars",
+      "crcRom": "1B8A0625",
+      "semCabecalho": true,
+      "grupo": "Central Brasileira de Traduções (extinto)",
+      "versao": "1.0",
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/super-mario-rpg-legend-of-the-seven-stars-cbt/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Super Mario World 2 - Yoshi's Island",
+      "crcRom": "857980B2",
+      "semCabecalho": true,
+      "grupo": "Fox Roms (extinto)",
+      "versao": "0.1 BETA",
+      "progresso": 99,
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/super-mario-world-2-yoshis-island-fox-roms/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Super Mario World",
+      "crcRom": "B19ED489",
+      "semCabecalho": true,
+      "grupo": "BabyPurpleYoshi",
+      "versao": "1.0",
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/super-mario-world-babypurpleyoshi/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Super Mario World",
+      "crcRom": "B19ED489",
+      "semCabecalho": true,
+      "grupo": "BR Traduções",
+      "versao": "1.2",
+      "progresso": 100,
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/super-mario-world-br-traducoes/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Super Mario World",
+      "crcRom": "B19ED489",
+      "semCabecalho": true,
+      "grupo": "Dannyel",
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/super-mario-world-dannyel/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Super Mario World",
+      "crcRom": "3C41070F",
+      "semCabecalho": true,
+      "grupo": "Emuroms (extinto)",
+      "versao": "1.01",
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/super-mario-world-emuroms/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Super Mario World",
+      "crcRom": "B19ED489",
+      "semCabecalho": true,
+      "grupo": "Emuroms (extinto)",
+      "versao": "1.01",
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/super-mario-world-emuroms/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Super Mario World",
+      "crcRom": "B9B52E0F",
+      "semCabecalho": true,
+      "grupo": "Samus",
+      "versao": "1.0",
+      "progresso": 85,
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/super-mario-world-samus/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Super Metroid",
+      "crcRom": "D63ED5F8",
+      "semCabecalho": true,
+      "grupo": "denim",
+      "versao": "1.0",
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/super-metroid-denim-e-spyblack/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Super Metroid",
+      "crcRom": "D63ED5F8",
+      "semCabecalho": true,
+      "grupo": "Diegoshark",
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/super-metroid-diegoshark/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Super Metroid",
+      "crcRom": "D63ED5F8",
+      "semCabecalho": true,
+      "grupo": "Metroid Forever",
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/super-metroid-metroid-forever/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Super R-Type (versão americana)",
+      "crcRom": "8B22C830",
+      "semCabecalho": true,
+      "grupo": "Nintendo BR",
+      "versao": "1.0",
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/super-r-type-versao-americana-nintendo-br/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Super R-Type (versão européia)",
+      "crcRom": "1631740D",
+      "semCabecalho": true,
+      "grupo": "Nintendo BR",
+      "versao": "1.0",
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/super-r-type-versao-europeia-nintendo-br/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Super Soccer",
+      "crcRom": "442C47CB",
+      "semCabecalho": true,
+      "grupo": "Bruno B. Furlan",
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/super-soccer-bruno-b.-furlan/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Super Soccer",
+      "crcRom": "4FD164D8",
+      "semCabecalho": true,
+      "grupo": "Bruno B. Furlan",
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/super-soccer-bruno-b.-furlan/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Super Street Fighter II - The New Challengers",
+      "crcRom": "6D86BFB0",
+      "semCabecalho": true,
+      "grupo": "BR Games",
+      "versao": "0.1",
+      "progresso": 99,
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/super-street-fighter-ii-the-new-challengers-br-games/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Tales of Phantasia",
+      "crcRom": "E9946B84",
+      "semCabecalho": true,
+      "grupo": "Emuroms e Dejap (ambos extintos)",
+      "versao": "1.00",
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/tales-of-phantasia-emuroms/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Teenage Mutant Ninja Turtles IV - Turtles in Time",
+      "crcRom": "5940BD99",
+      "semCabecalho": true,
+      "grupo": "ripman",
+      "versao": "1.0.2",
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/teenage-mutant-ninja-turtles-iv-turtles-in-time-ripman/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Teenage Mutant Ninja Turtles - Tournament Fighters",
+      "crcRom": "E2FE5DBF",
+      "semCabecalho": true,
+      "grupo": "ripman",
+      "versao": "Beta1",
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/teenage-mutant-ninja-turtles-tournament-fighters-ripman/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Tenchi Muyou! Game Hen",
+      "crcRom": "69D9CAA9",
+      "semCabecalho": true,
+      "grupo": "BR Translations (extinto)",
+      "progresso": 76,
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/tenchi-muyou-game-hen-br-translations/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Tenchi Muyou! Game Hen",
+      "crcRom": "9C0FECBF",
+      "semCabecalho": true,
+      "grupo": "BR Translations (extinto)",
+      "progresso": 76,
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/tenchi-muyou-game-hen-br-translations/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Terranigma",
+      "crcRom": "974523FF",
+      "semCabecalho": true,
+      "grupo": "Comunidade Terranigma do Orkut",
+      "progresso": 100,
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/terranigma-comunidade-terranigma-do-orkut/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Terranigma",
+      "crcRom": "974523FF",
+      "semCabecalho": true,
+      "grupo": "Terranigma Brasil (extinto)",
+      "versao": "0.8???",
+      "progresso": 25,
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/terranigma-terranigma-brasil/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Terranigma",
+      "crcRom": "974523FF",
+      "semCabecalho": true,
+      "grupo": "Traduz e IPS Center (ambos extintos)",
+      "versao": "0.1b",
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/terranigma-traduz-e-ips-center/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "The 7th Saga",
+      "crcRom": "B3ABDDE6",
+      "semCabecalho": true,
+      "grupo": "Bocafig Translations (extinto)",
+      "versao": "1.0",
+      "progresso": 100,
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/the-7th-saga-bocafig-translations/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "The Addams Family - Pugsley's Scavenger Hunt",
+      "crcRom": "153A00A7",
+      "semCabecalho": true,
+      "grupo": "JCN Traduções",
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/the-addams-family-pugsleys-scavenger-hunt-jcn-traducoes/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "The Addams Family - Pugsley's Scavenger Hunt",
+      "crcRom": "644E7FBF",
+      "semCabecalho": true,
+      "grupo": "JCN Traduções",
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/the-addams-family-pugsleys-scavenger-hunt-jcn-traducoes/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "The Blues Brothers",
+      "crcRom": "82B97464",
+      "semCabecalho": true,
+      "grupo": "ripman",
+      "versao": "Beta1",
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/the-blues-brothers-ripman/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "The Brainies",
+      "crcRom": "718CB0DF",
+      "semCabecalho": true,
+      "grupo": "ripman",
+      "versao": "Beta1",
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/the-brainies-ripman/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "The Combatribes",
+      "crcRom": "9304044A",
+      "semCabecalho": true,
+      "grupo": "ripman",
+      "versao": "Beta1",
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/the-combatribes-ripman/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "The Death and Return of Superman",
+      "crcRom": "012EF33D",
+      "semCabecalho": true,
+      "grupo": "ripman",
+      "versao": "Beta1",
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/the-death-and-return-of-superman-ripman/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "The Death and Return of Superman",
+      "crcRom": "A567957C",
+      "semCabecalho": true,
+      "grupo": "ripman",
+      "versao": "Beta1",
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/the-death-and-return-of-superman-ripman/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "The Great Circus Mystery Starring Mickey & Minnie",
+      "crcRom": "1903EA89",
+      "semCabecalho": true,
+      "grupo": "Fox Roms (extinto)",
+      "versao": "1.1",
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/the-great-circus-mystery-starring-mickey-and-minnie-fox-roms/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "The Ignition Factor",
+      "crcRom": "EE441564",
+      "semCabecalho": true,
+      "grupo": "Made In Brasil (extinto)",
+      "versao": "1.0",
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/the-ignition-factor-mib/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "The Jetsons - Invasion of the Planet Pirates",
+      "crcRom": "3E3073CE",
+      "semCabecalho": true,
+      "grupo": "ripman",
+      "versao": "Beta2",
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/the-jetsons-invasion-of-the-planet-pirates-ripman/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "The King of Dragons",
+      "crcRom": "DD505DF7",
+      "semCabecalho": true,
+      "grupo": "ripman",
+      "versao": "1.0.2",
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/the-king-of-dragons-ripman/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "The Legend of Zelda - A Link to the Past",
+      "crcRom": "777AAC2F",
+      "semCabecalho": true,
+      "grupo": "Central Brasileira de Traduções (extinto)",
+      "versao": "1.2",
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/the-legend-of-zelda-a-link-to-the-past-cbt/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "The Legend of Zelda - A Link to the Past",
+      "crcRom": "777AAC2F",
+      "semCabecalho": true,
+      "grupo": "Emuroms (extinto)",
+      "versao": "1.3",
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/the-legend-of-zelda-a-link-to-the-past-emuroms/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "The Legend of Zelda - A Link to the Past",
+      "crcRom": "777AAC2F",
+      "semCabecalho": true,
+      "grupo": "Hexagon (extinto)",
+      "versao": "1.3",
+      "progresso": 100,
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/the-legend-of-zelda-a-link-to-the-past-hexagon/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "The Legend of Zelda - A Link to the Past",
+      "crcRom": "777AAC2F",
+      "semCabecalho": true,
+      "grupo": "Hyrule Legends",
+      "versao": "1.0 BETA",
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/the-legend-of-zelda-a-link-to-the-past-hyrule-legends-trans-center-e-monkeys-traducoes/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "The Lion King",
+      "crcRom": "C8FBFAA8",
+      "semCabecalho": true,
+      "grupo": "Arktales",
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/the-lion-king-arktales/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "The Lion King",
+      "crcRom": "C8FBFAA8",
+      "semCabecalho": true,
+      "grupo": "Nintendo BR",
+      "versao": "BETA",
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/the-lion-king-nintendo-br/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "The Lion King",
+      "crcRom": "8A46ED37",
+      "semCabecalho": true,
+      "grupo": "Ricardo Altmann",
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/the-lion-king-ricardo-altmann/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "The Lion King",
+      "crcRom": "C8FBFAA8",
+      "semCabecalho": true,
+      "grupo": "Ricardo Altmann",
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/the-lion-king-ricardo-altmann/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "The Lion King",
+      "crcRom": "8A46ED37",
+      "semCabecalho": true,
+      "grupo": "Tradu-Roms",
+      "progresso": 100,
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/the-lion-king-tradu-roms/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "The Lion King",
+      "crcRom": "C8FBFAA8",
+      "semCabecalho": true,
+      "grupo": "Tradu-Roms",
+      "progresso": 100,
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/the-lion-king-tradu-roms/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "The Lord of the Rings - Volume 1",
+      "crcRom": "247C17D3",
+      "semCabecalho": true,
+      "grupo": "HexaBrasil (extinto)",
+      "progresso": 50,
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/the-lord-of-the-rings-volume-1-hexabrasil/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "The Lord of the Rings - Volume 1",
+      "crcRom": "CD2150C8",
+      "semCabecalho": true,
+      "grupo": "HexaBrasil (extinto)",
+      "progresso": 50,
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/the-lord-of-the-rings-volume-1-hexabrasil/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "The Lost Vikings",
+      "crcRom": "66989491",
+      "semCabecalho": true,
+      "grupo": "Fox Roms (extinto)",
+      "versao": "1.1",
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/the-lost-vikings-fox-roms/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "The Lost Vikings",
+      "crcRom": "6838BE08",
+      "semCabecalho": true,
+      "grupo": "Fox Roms (extinto)",
+      "versao": "1.1",
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/the-lost-vikings-fox-roms/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "The Lost Vikings II",
+      "crcRom": "3AA01DBD",
+      "semCabecalho": true,
+      "grupo": "Fox Roms (extinto)",
+      "versao": "1.0",
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/the-lost-vikings-ii-fox-roms/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "The Magical Quest Starring Mickey Mouse",
+      "crcRom": "0ACA9F18",
+      "semCabecalho": true,
+      "grupo": "Evil Darkness (extinto)",
+      "progresso": 99,
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/the-magical-quest-starring-mickey-mouse-evil-darkness/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "The Magical Quest Starring Mickey Mouse",
+      "crcRom": "BA50B79F",
+      "semCabecalho": true,
+      "grupo": "Evil Darkness (extinto)",
+      "progresso": 99,
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/the-magical-quest-starring-mickey-mouse-evil-darkness/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "The Magical Quest Starring Mickey Mouse",
+      "crcRom": "10874C70",
+      "semCabecalho": true,
+      "grupo": "Fox Roms (extinto)",
+      "versao": "1.0",
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/the-magical-quest-starring-mickey-mouse-fox-roms/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "The Mask",
+      "crcRom": "E17626E2",
+      "semCabecalho": true,
+      "grupo": "ripman",
+      "versao": "1.0.1",
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/the-mask-ripman/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Time Cop",
+      "crcRom": "130B0933",
+      "semCabecalho": true,
+      "grupo": "ripman",
+      "versao": "Beta1",
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/time-cop-ripman/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Time Slip",
+      "crcRom": "838D0304",
+      "semCabecalho": true,
+      "grupo": "ripman",
+      "versao": "Beta1",
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/time-slip-ripman/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Tiny Toon Adventures - Wild & Wacky Sports",
+      "crcRom": "F13002C7",
+      "semCabecalho": true,
+      "grupo": "Thirteen Traduções (extinto)",
+      "progresso": 100,
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/tiny-toon-adventures-wild-and-wacky-sports-thirteen-traducoes/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Tom & Jerry",
+      "crcRom": "8B1DAFBB",
+      "semCabecalho": true,
+      "grupo": "ripman",
+      "versao": "1.0",
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/tom-and-jerry-ripman/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Top Gear 2",
+      "crcRom": "2B88BEE8",
+      "semCabecalho": true,
+      "grupo": "Fábio Pavan",
+      "versao": "1.2",
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/top-gear-2-fabio-pavan/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Top Gear 2",
+      "crcRom": "2B88BEE8",
+      "semCabecalho": true,
+      "grupo": "Romhack BR (extinto)",
+      "versao": "1.1",
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/top-gear-2-romhack-br/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Top Gear 2 (versão americana)",
+      "crcRom": "2B88BEE8",
+      "semCabecalho": true,
+      "grupo": "Ricardo Miranda (aka Medieval)",
+      "versao": "beta-09-2014",
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/top-gear-2-versao-americana-medieval/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Top Gear 2 (versão europeia)",
+      "crcRom": "531463E1",
+      "semCabecalho": true,
+      "grupo": "Ricardo Miranda (Medieval)",
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/top-gear-2-versao-europeia-medieval/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Top Gear 3000",
+      "crcRom": "A20BE998",
+      "semCabecalho": true,
+      "grupo": "ripman",
+      "versao": "1.0.1",
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/top-gear-3000-ripman/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Top Gear",
+      "crcRom": "B0150052",
+      "semCabecalho": true,
+      "grupo": "Mr.Magoo",
+      "versao": "1.1",
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/top-gear-mr.magoo/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Top Gear",
+      "crcRom": "D34C49B7",
+      "semCabecalho": true,
+      "grupo": "Mr.Magoo",
+      "versao": "1.1",
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/top-gear-mr.magoo/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Top Gear",
+      "crcRom": "B0150052",
+      "semCabecalho": true,
+      "grupo": "TEG Brasil Remakes",
+      "progresso": 90,
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/top-gear-teg-brasil-remakes/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Top Gear",
+      "crcRom": "B0150052",
+      "semCabecalho": true,
+      "grupo": "TraduWorld (extinto)",
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/top-gear-traduworld/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Top Gear",
+      "crcRom": "D34C49B7",
+      "semCabecalho": true,
+      "grupo": "TraduWorld (extinto)",
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/top-gear-traduworld/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Top Racer",
+      "crcRom": "E5A57B12",
+      "semCabecalho": true,
+      "grupo": "Romhack BR (extinto)",
+      "versao": "1.1",
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/top-racer-romhack-br/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Top Racer",
+      "crcRom": "E5A57B12",
+      "semCabecalho": true,
+      "grupo": "Tradu-Roms",
+      "progresso": 100,
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/top-racer-tradu-roms/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "True Lies",
+      "crcRom": "40CA49AE",
+      "semCabecalho": true,
+      "grupo": "IPS Point (extinto)",
+      "progresso": 100,
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/true-lies-ips-point/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "U.N. Squadron",
+      "crcRom": "231F0F67",
+      "semCabecalho": true,
+      "grupo": "Made In Brasil (extinto)",
+      "versao": "1.2",
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/u.n.-squadron-mib/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "U.N. Squadron",
+      "crcRom": "231F0F67",
+      "semCabecalho": true,
+      "grupo": "World Traduções",
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/u.n.-squadron-world-traducoes/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Ultimate Mortal Kombat 3",
+      "crcRom": "F5BFE41E",
+      "semCabecalho": true,
+      "grupo": "ripman",
+      "versao": "0.5",
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/ultimate-mortal-kombat-3-ripman/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Warlock",
+      "crcRom": "A47884D0",
+      "semCabecalho": true,
+      "grupo": "Eder Pezão",
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/warlock-eder-pezao/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Warlock",
+      "crcRom": "D90530AC",
+      "semCabecalho": true,
+      "grupo": "Eder Pezão",
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/warlock-eder-pezao/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Warlock",
+      "crcRom": "DCADBD80",
+      "semCabecalho": true,
+      "grupo": "Eder Pezão",
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/warlock-eder-pezao/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Wolfchild",
+      "crcRom": "13BFB3A0",
+      "semCabecalho": true,
+      "grupo": "ripman",
+      "versao": "Beta1",
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/wolfchild-ripman/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Wonder Project J - Kikai no Shounen Pino",
+      "crcRom": "36079184",
+      "semCabecalho": true,
+      "grupo": "Trans-Center",
+      "versao": "0.99",
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/wonder-project-j-kikai-no-shounen-pino-trans-center/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Wonder Project J - Kikai no Shounen Pino",
+      "crcRom": "AF8F4DB9",
+      "semCabecalho": true,
+      "grupo": "Trans-Center",
+      "versao": "0.99",
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/wonder-project-j-kikai-no-shounen-pino-trans-center/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Worms",
+      "crcRom": "90D0FAC0",
+      "semCabecalho": true,
+      "grupo": "Emuroms (extinto)",
+      "versao": "0.9",
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/worms-emuroms/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "Worms",
+      "crcRom": "90D0FAC0",
+      "semCabecalho": true,
+      "grupo": "Tradu-Roms",
+      "versao": "0.95",
+      "progresso": 95,
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/worms-tradu-roms/",
+      "autorizacao": "nenhuma"
+    },
+    {
+      "jogo": "X-Men - Mutant Apocalypse",
+      "crcRom": "5E34822A",
+      "semCabecalho": true,
+      "grupo": "BR Games",
+      "pagina": "https://romhackers.org/traducoes/console/super-nes/x-men-mutant-apocalypse-br-games/",
+      "autorizacao": "nenhuma"
+    }
+  ]
 }
